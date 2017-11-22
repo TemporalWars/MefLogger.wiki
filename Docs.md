@@ -47,5 +47,6 @@ Next, you need to add the MEF Logger attribute to the start of your application.
 <br>
 Finally, if you want to manually log some message into the logger, use the code as shown below.&nbsp; You can place this code anywhere in your application, since the Enterprise component use 'Unity' to obtain the proper instances.&nbsp; In my example below,
  I created the LogEntry instance, with the message I want logged into the MEF Logger.&nbsp; Then, I updated the 'Categories' to specifically tell the MEF Logger to place this message into the 'General' listener.</p>
-<p><a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=meflogger&DownloadId=598587"><img title="MEFLogger_ShowManualLoggingUsuage" border="0" alt="MEFLogger_ShowManualLoggingUsuage" src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=meflogger&DownloadId=598588" width="611" height="297" style="border-top:0px; border-right:0px; border-bottom:0px; padding-top:0px; padding-left:0px; border-left:0px; display:inline; padding-right:0px"></a></p>
+<p><a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=meflogger&DownloadId=598587">
+<img title="MEFLogger_ShowManualLoggingUsuage" border="0" alt="MEFLogger_ShowManualLoggingUsuage" src="https://github.com/TemporalWars/MefLogger/blob/master/Documentation_MEFLogger_ShowManualLoggingUsuage_2.jpg" width="611" height="297" style="border-top:0px; border-right:0px; border-bottom:0px; padding-top:0px; padding-left:0px; border-left:0px; display:inline; padding-right:0px"></a></p>
 </div><div class="ClearBoth"></div>
