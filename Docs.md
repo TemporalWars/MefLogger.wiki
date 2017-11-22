@@ -19,7 +19,8 @@
 <h2><font color="#0000ff">How to Use:<br>
 </font></h2>
 <p>Using Visual Studios 2010, open up the application you want to update with the logging capabilities.&nbsp; Add the following four assemblies into your application, using Visual Studio's 'Add Reference' tool;</p>
-<p><a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=meflogger&DownloadId=598577"><img title="MEFLogger_AddReferences" border="0" alt="MEFLogger_AddReferences" src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=meflogger&DownloadId=598578" width="474" height="310" style="border-top:0px; border-right:0px; border-bottom:0px; padding-top:0px; padding-left:0px; border-left:0px; display:inline; padding-right:0px"></a></p>
+<p><a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=meflogger&DownloadId=598577">
+<img title="MEFLogger_AddReferences" border="0" alt="MEFLogger_AddReferences" src="https://github.com/TemporalWars/MefLogger/blob/master/Documentation_MEFLogger_AddReferences.jpg" width="474" height="310" style="border-top:0px; border-right:0px; border-bottom:0px; padding-top:0px; padding-left:0px; border-left:0px; display:inline; padding-right:0px"></a></p>
 <p>&nbsp;</p>
 <p>Then, if you are going to use Microsoft's Enterprise logger with this component, then add the following two assemblies;</p>
 <p><a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=meflogger&DownloadId=598579"><img title="MEFLogger_AddReferencesForEnterpriseLogger" border="0" alt="MEFLogger_AddReferencesForEnterpriseLogger" src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=meflogger&DownloadId=598580" width="474" height="310" style="border-top:0px; border-right:0px; border-bottom:0px; padding-top:0px; padding-left:0px; border-left:0px; display:inline; padding-right:0px"></a></p>
