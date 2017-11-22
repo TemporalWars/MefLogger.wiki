@@ -34,7 +34,8 @@
  have decided to place this setting in the App.cs 'Application_StartUp' entry point.&nbsp; However, in your own application you can add this to your opening constructor method.&nbsp; The important thing to notice in the picture below is the name of category
  groups, which you create within app.config file.<br>
 <br>
-<a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=meflogger&DownloadId=598583"><img title="MEFLogger_ShowsSettingCategoriesUsuage" border="0" alt="MEFLogger_ShowsSettingCategoriesUsuage" src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=meflogger&DownloadId=598584" width="504" height="341" style="border-top:0px; border-right:0px; border-bottom:0px; padding-top:0px; padding-left:0px; border-left:0px; display:inline; padding-right:0px"></a></p>
+<a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=meflogger&DownloadId=598583">
+<img title="MEFLogger_ShowsSettingCategoriesUsuage" border="0" alt="MEFLogger_ShowsSettingCategoriesUsuage" src="https://github.com/TemporalWars/MefLogger/blob/master/Documentation_MEFLogger_ShowsSettingCategoriesUsuage_2.jpg" width="504" height="341" style="border-top:0px; border-right:0px; border-bottom:0px; padding-top:0px; padding-left:0px; border-left:0px; display:inline; padding-right:0px"></a></p>
 <p><br>
 <br>
 Next, you need to add the MEF Logger attribute to the start of your application.&nbsp; Make sure this is outside the namespace, as shown in the picture below.&nbsp; Also, verify your applications namespace is set in the 'AttributeTargetTypes' property, as shown
