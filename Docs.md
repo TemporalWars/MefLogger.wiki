@@ -41,7 +41,8 @@
 Next, you need to add the MEF Logger attribute to the start of your application.&nbsp; Make sure this is outside the namespace, as shown in the picture below.&nbsp; Also, verify your applications namespace is set in the 'AttributeTargetTypes' property, as shown
  with the blue arrow.<br>
 <br>
-<a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=meflogger&DownloadId=598585"><img title="MEFLogger_ShowsSettingMEFAttribute" border="0" alt="MEFLogger_ShowsSettingMEFAttribute" src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=meflogger&DownloadId=598586" width="604" height="222" style="border-top:0px; border-right:0px; border-bottom:0px; padding-top:0px; padding-left:0px; border-left:0px; display:inline; padding-right:0px"></a></p>
+<a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=meflogger&DownloadId=598585">
+<img title="MEFLogger_ShowsSettingMEFAttribute" border="0" alt="MEFLogger_ShowsSettingMEFAttribute" src="https://github.com/TemporalWars/MefLogger/blob/master/Documentation_MEFLogger_ShowsSettingMEFAttribute_2.jpg" width="604" height="222" style="border-top:0px; border-right:0px; border-bottom:0px; padding-top:0px; padding-left:0px; border-left:0px; display:inline; padding-right:0px"></a></p>
 <p><br>
 <br>
 Finally, if you want to manually log some message into the logger, use the code as shown below.&nbsp; You can place this code anywhere in your application, since the Enterprise component use 'Unity' to obtain the proper instances.&nbsp; In my example below,
